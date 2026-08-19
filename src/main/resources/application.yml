@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: ss06-hw03-banking-agent
+  ai:
+    openai:
+      api-key: ${OPENROUTER_API_KEY}
+      base-url: ${OPENROUTER_BASE_URL:https://openrouter.ai/api/v1}
+      chat:
+        model: ${OPENROUTER_MODEL:google/gemini-2.5-flash}
+        temperature: 0.1
